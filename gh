@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Добро пожаловать в Web-страницу</title>
+</head>
+<body
+  align="center"
+  alink="tomato"
+  link="#FFFF00"
+  bgcolor="silver">
+
+<!-- Заголовки всех шести уровней -->
+<h1>Заголовок уровня 1</h1>
+<h2>Заголовок уровня 2</h2>
+<h3>Заголовок уровня 3</h3>
+<h4>Заголовок уровня 4</h4>
+<h5>Заголовок уровня 5</h5>
+<h6>Заголовок уровня 6</h6>
+
+<!-- Использование <br/> для разметки -->
+<p>Это первый параграф текста.<br/>Продолжение текста после тега <br/></p>
+<p>Второй параграф, выделенный тегами </p>
+
+<!-- Вставка гиперссылки -->
+<a href="http://playpack.ru/game/igri_makiyazh_koshek.html" title="game">Нажмите на ссылку</a>
+
+<!-- Форматированный текст с помощью <pre> -->
+<pre>
+Это форматированный текст.
+Можно использовать для кода или текста с сохранением пробелов и переносов.
+</pre>
+
+<!-- Вставка изображений -->
+<img src="file:///home/lamer/Загрузки/f15f80ac6e49a379f412fc5f2c9b29fd.jpg" alt="Описание изображения 1" width="200" height="150"/>
+<img src="file:///home/lamer/Загрузки/Pembroke_Welsh_Corgi_in_Grass.jpg" alt="Описание изображения 2" width="200" height="150"/>
+
+<!-- Таблица -->
+<table border="1">
+<tr align="center">
+<th colspan="3">Это таблица</th>
+</tr>
+<tr align="center">
+<td>Это</td>
+<td>ячейки</td>
+<td>для</td>
+</tr>
+<tr align="center">
+<td>данных</td>
+<td>в</td>
+<td>таблице</td>
+</tr>
+</table>
